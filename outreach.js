@@ -57,5 +57,5 @@ for (const user of users) {
     continue
   }
   await outreach(user);
-  await new Promise((resolve) => setTimeout(resolve, 8000));
+  await new Promise((resolve) => setTimeout(resolve, 5000));
 }
